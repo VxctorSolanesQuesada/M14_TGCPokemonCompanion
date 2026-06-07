@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "556722323709",
+    "project_id": "pokemontcg-ca4f6",
+    "storage_bucket": "pokemontcg-ca4f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556722323709:android:c2da646e9949375815fe94",
+        "android_client_info": {
+          "package_name": "com.M14.tcg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTgUdOB_4BUihNnXbr4KmQHf_54MOG-fI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
